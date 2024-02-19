@@ -24,6 +24,14 @@ CBDC的成功与否取决于其在全球范围内的信任和接受度。如果C
 3. **提高美元的竞争力：**
 美国政府和央行应该通过政策调整和市场机制等手段，提高美元在全球货币体系中的竞争力和吸引力，保持其作为世界货币的地位。
 
+路边社专题 - （拟）命题： 2024年路边社关于各国央行数字货币政策CBDC的前世今生与未来展望 （供讨论） 语言： EN？ （拟）中文？font 12, limited 50 pages （拟）撰稿人: 路边, XiaoPing, Lewis, pending invite Hengsir （拟）发行人: Gutta （拟）项目进展及负责 - 3 个月draft, May 定稿 （Feb-End of May， 2024），proposed publish in Q3 2024 by Amazon TBD -to be discussed 拟目录：序言，前言，正文 前言 - 路边 路边社简介 - 路边 历史回顾 - 央行数字货币政策CBDC的前世 (TBD) 当今国际金融动荡对CBDC的关键需求-政治与经济学逻辑 (TBD) CBDC的底层技术与研究-区块链与关联科技，什么是瓶颈 (TBD) 各国央行的策略与推动- CBDC的国际与区域生态 (TBD) 如何展望未来-对谁有什么样的意义 (TBD) 判断与小结： (TBD) Disclaimer: 
+子题#1： （拟）美国数字货币政策CBDC - 路边 
+子题#2： （拟）中国央行数字人民币CBDC - XiaoPing 
+子题#3： （拟）欧洲与其他各国数字货币政策CBDC - (TBD) 路边, XiaoPing, Lewis, pending invite Hengsir 
+子题#4： 外行菜鸟对新加坡本地金融管理部门央行数字货币政策CBDC的学习参考笔记 - Lewis, 5 pages
+子题#5： BRICS digital currency对美元的国际结算和储备货币的影响
+子题#6： 其他国际CDBC的发展现状和展望
+
 **结论：**
 CBDC的兴起为美元的全球地位带来了新的挑战，但同时也为美国和其他国家提供了机遇。有效的应对策略需要创新、合作和政策调整的综合考量，以应对CBDC可能带来的变革，并维护全球货币体系的稳定和可持续发展。
 

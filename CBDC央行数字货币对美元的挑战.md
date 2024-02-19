@@ -28,15 +28,16 @@ CBDC的成功与否取决于其在全球范围内的信任和接受度。如果C
 
 子题#1： （拟）美国数字货币政策CBDC - 路边 
 
-子题#2： （拟）中国央行数字人民币CBDC - XiaoPing 
+子题#2： （拟）中国央行数字人民币CBDC数字钱包的应用 - XiaoPing 
+子题#2-1 （拟）PBOC数字结算机制 - HengSir
 
 子题#3： （拟）欧洲与其他各国数字货币政策CBDC - (TBD) 路边, XiaoPing, Lewis, pending invite Hengsir 
 
 子题#4： 外行菜鸟对新加坡本地金融管理部门央行数字货币政策CBDC的学习参考笔记 - Lewis, 5 pages
 
-子题#5： BRICS digital currency对美元的国际结算和储备货币的影响
+子题#5： BRICS digital currency对美元的国际结算和储备货币的影响 - HengSir
 
-子题#6： 其他国际CDBC的发展现状和展望
+子题#6： 其他国际CDBC的发展现状和展望 - All
 
 
 **结论：**
